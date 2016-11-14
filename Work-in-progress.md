@@ -1,3 +1,3 @@
 The beginning:
 
-![Test]( Grundig60/pictures/pic001.jpg )
+![Test](https://github.com/teuler/Grundig60/pictures/pic001.jpg)
