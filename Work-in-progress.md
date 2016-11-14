@@ -1,3 +1,3 @@
 The beginning:
 
-[[pictures/pic001.jpg]]
+![[pictures/pic001.jpg]]
