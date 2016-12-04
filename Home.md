@@ -7,6 +7,7 @@ Startpunkt waren ein geerbtes [Grundig-Radio Typ 92 Rüster](http://www.radiomus
 [Home](https://github.com/teuler/Grundig60/wiki)  
 [Originalzustand](https://github.com/teuler/Grundig60/wiki/Originalzustand)  
 [Zerlegen und Säubern](https://github.com/teuler/Grundig60/wiki/Zerlegen-und-S%C3%A4ubern)  
+[Gehäuse überarbeiten](https://github.com/teuler/Grundig60/wiki/Geh%C3%A4use-%C3%BCberarbeiten)
 [Der neue Aufbau](https://github.com/teuler/Grundig60/wiki/Der-neue-Aufbau)  
 [Bedienungselemente](https://github.com/teuler/Grundig60/wiki/Bedienungselemente)  
 
