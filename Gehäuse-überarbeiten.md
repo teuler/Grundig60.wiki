@@ -10,7 +10,7 @@ Um das Holzgehäuse abschleifen und neu lackieren zu können, wurde die Frontpla
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic027.jpg)
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic028.jpg)
 
-Die Stoffbespannung wird durch eine neue (mit einem etwas anderen Muster) ersetzt:
+Die Stoffbespannung wird durch eine [neue](http://www.corrienmaas.nl/) - mit einem etwas anderen Muster - ersetzt:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic030.jpg)
 
