@@ -1,6 +1,6 @@
 Ziel war es, möglichst alle bisherigen Bedienelemente zu verwenden, d.h. zum Beispiel, die TA-Taste führt dazu, dass der Verstärker mit dem AUX-Audioeingang verbunden wird, die MW-Taste verbindet das DAB-Radio mit dem Verstärker, etc. Daher galt es zunächst, alle Tasten und Drehregler abzugreifen
 
-Bei den Tasten (Mitte des Bildes) und den Potis - der Lautstärke- und der Tonregler (links im Bild) - war das vergleichsweise einfach:
+Bei den Tasten (Mitte des Bildes) und den Potis - der Lautstärke- und der Tonregler (links im Bild) - war das vergleichsweise einfach. Hier der Blick von unten:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic024.jpg)
 
@@ -13,6 +13,6 @@ Hier die Basis des Radios mit allen Kabeln zu den Bedienelementen (ein paar Kabe
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic022.jpg)
 
-Und von unten:
+Anschließend wurden die Bedienelemente mit dem Aufbau getestet:
 
-![](https://github.com/teuler/Grundig60/blob/master/pictures/pic024.jpg)
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic021.jpg)
