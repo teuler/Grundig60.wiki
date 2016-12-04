@@ -4,8 +4,12 @@ Bei den Tasten (Mitte des Bildes) und den Potis - der Lautstärke- und der Tonre
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic024.jpg)
 
-Eine Herausforderung (für mich) war den Senderwahl-Regler abzugreifen. Der Regler verstellt einen Drehkondensator mit einem recht kleinen Kapazitätsbereich (einige pF bis einige Hundert pF) 
+Eine Herausforderung (für mich) war den Senderwahl-Regler abzugreifen. Der Regler verstellt einen Drehkondensator mit einem recht kleinen Kapazitätsbereich (einige pF bis einige Hundert pF). Im Internet findet man eine Reihe von Lösungen, wie man mit einem Arduino Kapazität misst. Die interessanteste (u.a. weil ohne externe Komponenten auskommend) und genauste findet man jedoch bei [Jonathan Nethercott](http://wordpress.codewrite.co.uk/pic/2014/01/21/cap-meter-with-arduino-uno/) und diese funktioniert bei dem im Radio verbauten Drehkondensator ausreichend genau.
 
-Jonathan Nethercott für seine simple aber erstaunlich genaue Methode zur Kapazitätsmessung nur mit einem Arduino Uno
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic023.jpg)
 
-![](https://github.com/teuler/Grundig60/blob/master/pictures/pic024.jpg)
+
+
+Hier die Basis des Radios mit allen Kabeln zu den Bedienelementen (ein paar Kabel sind "Ersatz", daher scheinen es so viele zu sein ...):
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic022.jpg)
