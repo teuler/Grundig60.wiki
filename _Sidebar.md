@@ -1,2 +1,2 @@
-Home
+[Home](https://github.com/teuler/Grundig60/wiki)
 Originalzustand
