@@ -13,6 +13,6 @@ Hier die Basis des Radios mit allen Kabeln zu den Bedienelementen (ein paar Kabe
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic022.jpg)
 
-Anschließend wurden die Bedienelemente mit dem Aufbau getestet:
+Anschließend wurden die Bedienelemente mit dem [Aufbau](https://github.com/teuler/Grundig60/wiki/Der-neue-Aufbau) getestet:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic021.jpg)
