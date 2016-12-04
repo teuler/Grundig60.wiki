@@ -1,9 +1,15 @@
 ### Komponenten
 
-* Seeeduino Mega
+* *[DAB/DAB+ FM Digital Radio Development Board](http://www.monkeyboard.org/products/85-developmentboard/80-dab-fm-digital-radio-development-board)*  
 
-* *OLED-Display mit SPI-Anschluss*  
-Die Ansteuerung des SPI-Displays hat leider den DAB-Empfang gestört. Die Störungen traten nur auf, wenn der Bildschirminhalt geändert wurde, d.h. für seltene Statusmeldungen würde das wahrscheinlich akzeptabel sein. Allerdings war sowieso nicht klar, wo das angebracht werden sollte, ohne das Aussehen des Radios zu stark zu verändern. In der aktuellen Version wurde es daher weggelassen; das Shield enthält aber eine freie I2C-Schnittstelle, über die man an entsprechendes Display anschließen könnte.
+* *[Seeeduino Mega](http://wiki.seeed.cc/Seeeduino_Mega/)*  
+Hat mehr als eine serielle Schnittstelle in Hardware ausgeführt (eine wird für das Monkeyboard benötigt), mehr RAM und EEPROM als ein normaler Arduino, ist aber kompakter als der normale Arduino-Mega.
+
+* *[TFT-Display mit SPI-Anschluss](https://learn.adafruit.com/1-8-tft-display/overview)*  
+Die Ansteuerung des Displays hat leider den DAB-Empfang gestört. Die Störungen traten nur auf, wenn der Bildschirminhalt geändert wurde, d.h. für seltene Statusmeldungen würde das wahrscheinlich akzeptabel sein. Allerdings war sowieso nicht klar, wo das angebracht werden sollte, ohne das Aussehen des Radios zu stark zu verändern. In der aktuellen Version wurde es daher weggelassen; das Shield enthält aber eine freie I2C-Schnittstelle, über die man an entsprechendes Display (z.B. ein [monochromes OLED-Display](https://www.adafruit.com/product/931)) anschließen könnte.
+
+* *USB-Hub mit Netzteil* zur Stromversorgung
+Es werden nur 3 Anschlüsse benötigt, aber solche mit mehr USB-Anschlüssen haben i.d.R. den Vorteil, dass sie ein stärkeres Netzteil mitbringen (z.B. 3,5 A bei 7-fach).
 
 
 ### Testaufbau
@@ -12,6 +18,5 @@ Hier ein Bild des ersten Testaufbaus:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic009.jpg)
 
-Oben links der Seeeduino Mega (rot), am linken Rand das SPI-OLED-Display
+Oben links der Seeeduino Mega (rot), am linken Rand das TFT-Display, rechts daneben das Monkeyboard, an der rechten Bildseite ein 7-fach USB-Hub mit Netzteil zur Stromversorgung
 
-Die Ansteuerung des SPI-Displays hat leider den DAB-Empfang gestört. Die Störungen traten nur auf, wenn der Bildschirminhalt geändert wurde, d.h. für seltene Statusmeldungen würde das wahrscheinlich akzeptabel sein. Allerdings war sowieso nicht klar, wo das angebracht werden sollte, ohne das Aussehen des Radios zu stark zu verändern. In der aktuellen Version wurde es daher weggelassen; das Shield enthält aber eine freie I2C-Schnittstelle, über die man an entsprechendes Display anschließen könnte.
