@@ -18,3 +18,15 @@ Die gesäuberte Tastatur von vorne; links im Bild die Nadel der Senderanzeige, d
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic016.jpg)
 
+Der [Luft-Drehkondensator](https://de.wikipedia.org/wiki/Variabler_Kondensator#Luft-Drehkondensatoren) für die Senderauswahl - die Kapazität beträgt je nach Einstellung zwischen ~20 und ~300 pF. Dieser Wert wird später ausgelesen um auch im Digitalradio die Senderwahl zu ermöglichen.
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic017.jpg)
+
+Die ausgebaute Tastatur-Mechanik:
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic018.jpg)
+
+... und von hinten. Hier sieht man die Anschlüsse, die später abgegriffen werden, um die Tastenposition (gedrückt oder losgelassen) abzufragen.
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic019.jpg)
+
