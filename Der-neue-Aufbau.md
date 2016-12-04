@@ -14,8 +14,13 @@ Die Ansteuerung des Displays hat leider den DAB-Empfang gestört. Die Störungen
 * *USB-Hub mit Netzteil* zur Stromversorgung  
 Es werden nur 3 Anschlüsse benötigt, aber solche mit mehr USB-Anschlüssen haben i.d.R. den Vorteil, dass sie ein stärkeres Netzteil mitbringen (z.B. 3,5 A bei 7-fach).
 
+###Übersicht
 
-### Testaufbau
+Dieses Diagramm zeigt die wesentlichen Komponenten und Verbindungen:
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/Schema.png)
+
+###Testaufbau
 
 Hier ein Bild des ersten Testaufbaus:
 
