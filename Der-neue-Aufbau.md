@@ -11,7 +11,7 @@ Die Ansteuerung des Displays hat leider den DAB-Empfang gestört. Die Störungen
 * *[WS2812 Breakout mit RGB LED](http://www.watterott.com/de/WS2812-Breakout)*  
 Übernimmt die Beleuchtung der Senderanzeige des Radios und zeigt durch Farbwechsel verschiedene Zustände wie Sendersuche, Fehler etc. an.
 
-* *USB-Hub mit Netzteil* zur Stromversorgung
+* *USB-Hub mit Netzteil* zur Stromversorgung  
 Es werden nur 3 Anschlüsse benötigt, aber solche mit mehr USB-Anschlüssen haben i.d.R. den Vorteil, dass sie ein stärkeres Netzteil mitbringen (z.B. 3,5 A bei 7-fach).
 
 
