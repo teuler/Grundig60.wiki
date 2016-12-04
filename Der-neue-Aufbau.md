@@ -21,5 +21,5 @@ Hier ein Bild des ersten Testaufbaus:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic009.jpg)
 
-Oben links der Seeeduino Mega (rot), am linken Rand das TFT-Display, rechts daneben das Monkeyboard. An der Linken Bildseite sieht man auch die RGC-LED. An der rechten Bildseite ist das USB-Hub mit Netzteil zur Stromversorgung und ein Breadboard mit der Audio-Verstärkerschaltung.
+Oben links der Seeeduino Mega (rot), am linken Rand das TFT-Display, rechts daneben das Monkeyboard. An der Linken Bildseite sieht man auch die RGC-LED. An der rechten Bildseite ist das USB-Hub mit Netzteil zur Stromversorgung und ein Breadboard mit der [Audio-Verstärkerschaltung](https://github.com/NikolaiRadke/NOKO/wiki/4_3_Verst%C3%A4rker).
 
