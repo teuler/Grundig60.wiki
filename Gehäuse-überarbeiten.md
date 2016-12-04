@@ -1,6 +1,6 @@
 ###Frontplatte mit Lautsprecher
 
-Um das Holzgehäuse abschleifen und neu lackieren zu können, wurde die Frontplatte mit dem Lautsprecher entfernt:
+Um das Holzgehäuse abschleifen und neu lackieren zu können, wurde die Frontplatte mit dem Lautsprecher abmontiert:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic025.jpg)
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic026.jpg)
