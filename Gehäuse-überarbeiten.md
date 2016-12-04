@@ -14,4 +14,24 @@ Die Stoffbespannung wird durch eine [neue](http://www.corrienmaas.nl/) - mit ein
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic030.jpg)
 
+...
+
+###Gehäuse
+
+Hier das Gehäuse vor der Überarbeitung; der Lack ist teilweise abgeschliffen und auf der Oberseite prangt ein häßlicher Wasserring:
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic032.jpg)
+
+Nach dem Abschleifen (naß, mit 100er Körnung), sieht das Gehäuse so aus:
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic031.jpg)
+
+Oberseite ohne Wasserring:
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic033.jpg)
+
+...
+
+
+
 
