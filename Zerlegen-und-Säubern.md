@@ -2,7 +2,7 @@ Da das Radio ein modernes Innenleben erhalten sollte (und ich von Analogtechnik 
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic010.jpg)
 
-Front, Drehknöpfe und Zierleise wurden entfernt und zur Seite gelegt:
+Front, Drehknöpfe und Zierleiste wurden entfernt und zur Seite gelegt:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic011.jpg)
 
