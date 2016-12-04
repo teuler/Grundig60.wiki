@@ -1,4 +1,3 @@
+Nach dem Öffnen ein Blick ins Innere des Radios - abenteuerliche gestaltete Technik und viel, viel, viel Staub ...
 
-The beginning:
-
-![](https://github.com/teuler/Grundig60/blob/master/pictures/pic004.jpg)
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic001.jpg)
