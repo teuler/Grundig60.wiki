@@ -2,6 +2,11 @@
 
 Startpunkt waren ein geerbtes [Grundig-Radio Typ 92 Rüster](http://www.radiomuseum.org/r/grundig_musikgeraet_92_1.html) (Jahrgang ca. 1959/60) und eine [Platine für ein DAB+-Radio](http://www.monkeyboard.org/products/85-developmentboard/80-dab-fm-digital-radio-development-board).
 
+###Inhaltsverzeichnis
+
+[Home](https://github.com/teuler/Grundig60/wiki)  
+[Originalzustand](https://github.com/teuler/Grundig60/wiki/Originalzustand)  
+
 ###Danksagung
 
 [Nikolai Radke](https://github.com/NikolaiRadke) für sein Design eines [Audioverstärkers](https://github.com/NikolaiRadke/NOKO/wiki/4_3_Verst%C3%A4rker), der den DAB+-Radio-Empfang nicht stört (im Gegensatz zu einigen anderen Lösungen, die ich probiert habe -- zugegebenermaßen ohne viel Erfahrung mit solchen Verstärkern).
