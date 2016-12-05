@@ -1,18 +1,20 @@
-### Komponenten
+###Hauptkomponenten
 
 * *[DAB/DAB+ FM Digital Radio Development Board](http://www.monkeyboard.org/products/85-developmentboard/80-dab-fm-digital-radio-development-board)*  
 
 * *[Seeeduino Mega](http://wiki.seeed.cc/Seeeduino_Mega/)*  
 Hat mehr als eine serielle Schnittstelle in Hardware ausgeführt (eine wird für das Monkeyboard benötigt), mehr RAM und EEPROM als ein normaler Arduino, ist aber kompakter als der Arduino-Mega.
 
-* *[TFT-Display mit SPI-Anschluss](https://learn.adafruit.com/1-8-tft-display/overview)*  
-Die Ansteuerung des Displays hat leider den DAB-Empfang gestört. Die Störungen traten nur auf, wenn der Bildschirminhalt geändert wurde, d.h. für seltene Statusmeldungen würde das wahrscheinlich akzeptabel sein. Allerdings war sowieso nicht klar, wo das angebracht werden sollte, ohne das Aussehen des Radios zu stark zu verändern. In der aktuellen Version wurde es daher weggelassen; das Shield enthält aber eine freie I2C-Schnittstelle, über die man an entsprechendes Display (z.B. ein [monochromes OLED-Display](https://www.adafruit.com/product/931)) anschließen könnte.
-
 * *[WS2812 Breakout mit RGB LED](http://www.watterott.com/de/WS2812-Breakout)*  
 Übernimmt die Beleuchtung der Senderanzeige des Radios und zeigt durch Farbwechsel verschiedene Zustände wie Sendersuche, Fehler etc. an. Diese RGB-LEDs lassen sich zu einer Kette verbinden, d.h. es können bei Bedarf mehr als eine LED verwendet werden, ohne den Aufbau groß zu modifizieren.
 
 * *USB-Hub mit Netzteil* zur Stromversorgung  
 Es werden nur 3 Anschlüsse benötigt, aber solche mit mehr USB-Anschlüssen haben i.d.R. den Vorteil, dass sie ein stärkeres Netzteil mitbringen (z.B. 3,5 A bei 7-fach).
+
+###Optionale Komponten
+
+* *[TFT-Display mit SPI-Anschluss](https://learn.adafruit.com/1-8-tft-display/overview)*  
+Die Ansteuerung des Displays hat leider den DAB-Empfang gestört. Die Störungen traten nur auf, wenn der Bildschirminhalt geändert wurde, d.h. für seltene Statusmeldungen würde das wahrscheinlich akzeptabel sein. Allerdings war sowieso nicht klar, wo das angebracht werden sollte, ohne das Aussehen des Radios zu stark zu verändern. In der aktuellen Version wurde es daher weggelassen; das Shield enthält aber eine freie I2C-Schnittstelle, über die man an entsprechendes Display (z.B. ein [monochromes OLED-Display](https://www.adafruit.com/product/931)) anschließen könnte.
 
 ###Übersicht
 
