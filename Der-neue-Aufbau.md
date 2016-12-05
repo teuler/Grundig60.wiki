@@ -1,21 +1,7 @@
 ###Hauptkomponenten
 
 * *[DAB/DAB+ FM Digital Radio Development Board](http://www.monkeyboard.org/products/85-developmentboard/80-dab-fm-digital-radio-development-board)*  
-Das Board enthält ein kombinierter DAB/UKW-Radio (Keystone T1_L4A_8290C)
-
-Designed in Australia, the DAB+ FM Digital Radio Development Board provides a platform for developing and evaluating DAB+ and FM receiver.  The board contains a Keystone T1_L4A_8290C DAB/FM module and a Microchip PIC18F14K50 microcontroller.  The T1_L4A_8290C module is an ultra low power DAB/FM receiver module with the following features:
-
-    ETSI EN 300 401 compliant receiver
-    DAB/DAB+ sensitivity to -99dBm (typical)  
-    Decodes multiple audio services up to 256kbps without external RAM  
-    FM with RDS (*** RDS reception only available for station name, station text and genre and is subjected to certain condition of power level and frequency deviation)
-    Combined antenna input for FM / Band3
-    Support DAB L-Band reception (*** Although the Keystone module supports L-Band, the SMA connector has no connection to the L-Band pin, customer will need to solder a separate antenna and other passive components to make it work.)
-    Serial control interface  
-    RoHS compliant
-
-The Microchip PIC18F14K50 provides a USB to Serial interface for the T1_L4A_8290C module to communicate with the host PC.  Despite the sample code provided in this Development Board for communicating with the board is based on serial communication, user can analyse the serial communication and implements a driverless HID protocol by rewriting the firmware on the PIC18F14K50. 
-***
+Das Board enthält ein kombiniertes DAB/UKW-Radio (Keystone T1_L4A_8290C) und einen PIC Mikrokontroller (PIC18F14K50). Der Mikrokontroller enthält ein einfaches serielles Protokoll, dass es ermöglicht, das Radio als HID-Gerät anzusprechen. Die Leute von Monkeyboard liefern dazu eine Windows-DLL und ein entsprechendes (Visual Basic) Programm zum Testen. Will man das Radio direkt von einem Arduino aus ansprechen, muss die Firmware auf dem PIC durch eine Version ersetzen, die sich nicht mehr in die serielle Kommunikation "einmischt" (siehe Anweisungen auf der Webseite von Monkeyboard). Aus rechtlichen Gründen, bekommt man erst beim Nachweis des Kaufs eines DAB-Monkeyboards Informationen über die serielle API des Radios; damit ist es aber dann recht einfach, entsprechende Software für den Arduino zu schreiben.
 
 * *[Seeeduino Mega](http://wiki.seeed.cc/Seeeduino_Mega/)*  
 Hat mehr als eine serielle Schnittstelle in Hardware ausgeführt (eine wird für das Monkeyboard benötigt), mehr RAM und EEPROM als ein normaler Arduino, ist aber kompakter als der Arduino-Mega.
