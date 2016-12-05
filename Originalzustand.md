@@ -19,3 +19,5 @@ Einige Aufnahmen von unten:
 Die Rückseite/Mechanik der Tasten mit Anschlüssen:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic007.jpg)
+
+Weiter zu [Zerlegen und Säubern](https://github.com/teuler/Grundig60/wiki/Zerlegen-und-S%C3%A4ubern) ...
