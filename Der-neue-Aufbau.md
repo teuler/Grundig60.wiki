@@ -5,7 +5,7 @@
 * *[Seeeduino Mega](http://wiki.seeed.cc/Seeeduino_Mega/)*  
 Hat mehr als eine serielle Schnittstelle in Hardware ausgeführt (eine wird für das Monkeyboard benötigt), mehr RAM und EEPROM als ein normaler Arduino, ist aber kompakter als der Arduino-Mega.
 
-* *[WS2812 Breakout mit RGB LED](http://www.watterott.com/de/WS2812-Breakout)*  
+* *[WS2812 Breakout mit RGB LED](https://github.com/watterott/WS2812-Breakout)*  
 Übernimmt die Beleuchtung der Senderanzeige des Radios und zeigt durch Farbwechsel verschiedene Zustände wie Sendersuche, Fehler etc. an. Diese RGB-LEDs lassen sich zu einer Kette verbinden, d.h. es können bei Bedarf mehr als eine LED verwendet werden, ohne den Aufbau groß zu modifizieren.
 
 * *USB-Hub mit Netzteil* zur Stromversorgung  
