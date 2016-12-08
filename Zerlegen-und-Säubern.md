@@ -30,3 +30,4 @@ Die ausgebaute Tastatur-Mechanik:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic019.jpg)
 
+Weiter zu [Gehäuse überarbeiten](https://github.com/teuler/Grundig60/wiki/Geh%C3%A4use-%C3%BCberarbeiten)  
