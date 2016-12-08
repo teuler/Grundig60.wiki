@@ -32,6 +32,4 @@ Oberseite ohne Wasserring:
 
 ...
 
-
-
-
+Weiter zum [neuen Aufbau](https://github.com/teuler/Grundig60/wiki/Der-neue-Aufbau)  
