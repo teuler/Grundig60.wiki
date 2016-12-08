@@ -34,3 +34,5 @@ Oben links der Seeeduino Mega (rot), am linken Rand das TFT-Display, rechts dane
 Testaufbau mit angeschlossenem Originallautsprecher:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic008.jpg)
+
+Weiter zu den [Bedienungselemente](https://github.com/teuler/Grundig60/wiki/Bedienungselemente)  
