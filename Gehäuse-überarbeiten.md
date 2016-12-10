@@ -30,6 +30,7 @@ Oberseite ohne Wasserring:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic033.jpg)
 
-...
+Dann beizen (Holzbeize auf Wasserbasis, "Eiche"), über Nacht trocknen lassen und zwei Schichten klarer Acryllack; dazwischen Anschleifen (naß, mit 280er Körnung).
 
+...
 Weiter zum [neuen Aufbau](https://github.com/teuler/Grundig60/wiki/Der-neue-Aufbau)  
