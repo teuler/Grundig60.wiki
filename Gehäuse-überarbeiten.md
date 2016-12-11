@@ -22,7 +22,6 @@ Anstatt den Stoff aufzukleben - hier gab es zuviele negative bzw. widersprüchli
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic036.jpg)
 
-
 ###Gehäuse
 
 Hier das Gehäuse vor der Überarbeitung; der Lack ist teilweise abgeschliffen und auf der Oberseite prangt ein häßlicher Wasserring:
@@ -37,7 +36,16 @@ Oberseite ohne Wasserring:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic033.jpg)
 
-Dann beizen (Holzbeize auf Wasserbasis, "Eiche"), über Nacht trocknen lassen und zwei Schichten klarer Acryllack; dazwischen Anschleifen (naß, mit 280er Körnung).
+Dann beizen (Holzbeize auf Wasserbasis, "Eiche"), über Nacht trocknen lassen und zwei Schichten klarer Acryllack; dazwischen Anschleifen (mit 280er Körnung).
 
 ...
+
+Derweil musste die Zierleiste neu lackiert werden (Kunstharz Emaille "lichtgrau" aus der Sprühdose). Hier das Resultat:
+
+...
+
+###Zusammenbau
+
+...
+
 Weiter zum [neuen Aufbau](https://github.com/teuler/Grundig60/wiki/Der-neue-Aufbau)  
