@@ -14,7 +14,14 @@ Die Stoffbespannung wird durch eine [neue](http://www.corrienmaas.nl/) - mit ein
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic030.jpg)
 
-...
+Nach viel Gezerre und Geschimpfe, hier die neue Bespannung der Frontplatte. Ganz gerade ist es leider nicht geworden:
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic035.jpg)
+
+Anstatt den Stoff aufzukleben - hier gab es zuviele negative bzw. widersprüchliche Empfehlungen im Internet - wurde er festgetackert. Irgendwie muss das auch besser/einfacher gehen; vielleicht beim nächsten Mal ...
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic036.jpg)
+
 
 ###Gehäuse
 
