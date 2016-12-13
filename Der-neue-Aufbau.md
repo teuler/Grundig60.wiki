@@ -1,3 +1,9 @@
+###Übersicht
+
+Dieses Diagramm zeigt die wesentlichen Komponenten und Verbindungen:
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/Schema.png)
+
 ###Hauptkomponenten
 
 * *[DAB/DAB+ FM Digital Radio Development Board](http://www.monkeyboard.org/products/85-developmentboard/80-dab-fm-digital-radio-development-board)*  
@@ -19,12 +25,6 @@ Es werden nur 3 Anschlüsse benötigt, aber solche mit mehr USB-Anschlüssen hab
 * *[TFT-Display mit SPI-Anschluss](https://learn.adafruit.com/1-8-tft-display/overview)*  
 Die Ansteuerung des Displays hat leider den DAB-Empfang gestört. Die Störungen traten nur auf, wenn der Bildschirminhalt geändert wurde, d.h. für seltene Statusmeldungen würde das wahrscheinlich akzeptabel sein. Allerdings war sowieso nicht klar, wo das angebracht werden sollte, ohne das Aussehen des Radios zu stark zu verändern. In der aktuellen Version wurde es daher weggelassen; das Shield enthält aber eine freie I2C-Schnittstelle, über die man an entsprechendes Display (z.B. ein [monochromes OLED-Display](https://www.adafruit.com/product/931)) anschließen könnte.
 
-###Übersicht
-
-Dieses Diagramm zeigt die wesentlichen Komponenten und Verbindungen:
-
-![](https://github.com/teuler/Grundig60/blob/master/pictures/Schema.png)
-
 ###Testaufbau
 
 Hier ein Bild des ersten Testaufbaus:
@@ -38,3 +38,12 @@ Testaufbau mit angeschlossenem Originallautsprecher:
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic008.jpg)
 
 Weiter zu den [Bedienungselemente](https://github.com/teuler/Grundig60/wiki/Bedienungselemente)  
+
+###Platine
+
+Hier die Verschaltung als Steckplatinen-Ansicht und die erste Version der Platine; beide wurden mit Fritzing erstellt:
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/DAB_Radio_v2_Steckplatine_small.jpg)  
+![](https://github.com/teuler/Grundig60/blob/master/pictures/DAB_Radio_v2_Leiterplatte.png)  
+
+Weiter zu ...
