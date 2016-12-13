@@ -41,9 +41,18 @@ Weiter zu den [Bedienungselemente](https://github.com/teuler/Grundig60/wiki/Bedi
 
 ###Platine
 
-Hier die Verschaltung als Steckplatinen-Ansicht und die erste Version der Platine; beide wurden mit Fritzing erstellt:
+Hier die Verschaltung in der Steckplatinen-Ansicht, mit Fritzing erstellt:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/DAB_Radio_v2_Steckplatine_small.jpg)  
+
+Die Leiterplatine ist ein größeres "shield" für den Seeeduino Mega. Sie enhält im wesentlichen den Audio-Verstärker und eine Menge Anschlüsse:
+
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/DAB_Radio_v2_Leiterplatte.png)  
+
+Folgende Anschlüsse sind vorgesehen:
+
+1. J1_DAB - die serielle Verbindung zur DAB-Radio-Platine (*tx1*, *rx1*), dazu *shdn* (...) und *shnt* (...).
+2. J2_LED - Strom- und Datenleitung für die RGB-LED(s)
+3. J3_power - Spannungsversorgung des Audioverstärkers (mind. 5V, besser 6.5 V, siehe [hier](https://github.com/NikolaiRadke/NOKO/wiki/4_1_Stromversorgung))
 
 Weiter zu ...
