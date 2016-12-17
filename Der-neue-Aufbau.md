@@ -63,6 +63,9 @@ Folgende Anschlüsse sind vorgesehen:
 - **J11** - Anschluß für die UKW-Taste.
 - **J12** - Anschluß für die TA-, MW- und Sprache-Tasten.
 
+Hier die fast vollständig bestückte Platine. Bisher konnte noch kein Fehler festgestellt werden. Der Audio-Verstärker läuft schon mal. Um die richtigen Widerstände für den Lautstärkeregler ausprobieren (und ggf. ändern) zu können, wurden R5 bis R6 als Steckleisten ausgelegt. 
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic038.jpg)
 
 
 Weiter zu ...
