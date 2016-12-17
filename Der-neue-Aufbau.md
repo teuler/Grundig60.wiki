@@ -67,5 +67,9 @@ Hier die fast vollständig bestückte Platine. Bisher konnte noch kein Fehler fe
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic038.jpg)
 
+Lautstärkeregler und Originallautsprecher im Gehäuse sind angeschlossen und überraschenderweise funktioniert es ... Getestet wurde auch, ob der Seeeduino - welcher unter der weißen Platine sitzt - den Verstärker an- und ausschalten und den Audiokanal (*radio*, *AUX*) wechseln kann.
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic039.jpg)
+
 
 Weiter zu ...
