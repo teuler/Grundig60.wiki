@@ -70,7 +70,7 @@ Die Leiterplatine ist ein größeres "shield" für den Seeeduino Mega. Sie enhä
 - **J8** - optionaler Anschluss für ein weiteres Poti (derzeit ungenutzt).
 
 
-Hier die fast vollständig bestückte Platine. Bisher konnte noch kein Fehler festgestellt werden. Der Audio-Verstärker läuft schon mal. Um die richtigen Widerstände für den Lautstärkeregler ausprobieren (und ggf. ändern) zu können, wurden R5 bis R6 als Steckleisten ausgelegt. 
+Hier die fast vollständig bestückte Platine. Bisher konnte noch kein Fehler festgestellt werden. Der Audio-Verstärker läuft schon mal. Um die richtigen Widerstände für den Lautstärkeregler ausprobieren (und ggf. ändern) zu können, wurden R5 bis R6 als Steckleisten ausgelegt. Links die beiden Audioeingänge (*radio*, *AUX*), rechts die Lautsprecheranschlüsse (als Klemmanschlüsse). 
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic038.jpg)
 
