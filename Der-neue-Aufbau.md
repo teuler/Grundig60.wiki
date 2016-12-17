@@ -54,5 +54,15 @@ Folgende Anschlüsse sind vorgesehen:
 - **J1_DAB** - die serielle Verbindung zur DAB-Radio-Platine (*tx1*, *rx1*), dazu *shdn* (...) und *shnt* (...).
 - **J2_LED** - Strom- und Datenleitung für die RGB-LED(s)
 - **J3_power** - Spannungsversorgung des Audioverstärkers (mind. 5V, besser 6.5 V, siehe [hier](https://github.com/NikolaiRadke/NOKO/wiki/4_1_Stromversorgung))
+- **J4** - Jumper, legt den linken und rechten Kanal zusammen (mono) oder hält die Kanäle getrennt (stereo)
+- **J6** - optionaler I2C-Anschluss mit 5V-Versorgungsspannung (*vcc*, *gnd*, *scl*, *sda*). Hier ließe sich beispielsweise ein entsprechendes Display anschließen (derzeit ungenutzt).
+- **J7** - Anschluss von zwei Potis für Lautstärke (*vol*) und Tonregler (*ton*); hier werden die ursprünglichen Regler angeschlossen.
+- **J8** - optionaler Anschluss für ein weiteres Poti (derzeit ungenutzt).
+- **J9** - Jumper, hier kann kann man wählen, ob die Spannung, die zur Messung der Potis (*ton1*, *ton2*) angelegt wird, nur während der Messung anliegen soll (sie wird dann vom Pin *d7* geliefert), oder ob dauerhaft Spannung anliegen soll (*vcc*). Die Messung der Kapazität am Senderregler ist genauer und schwankt weniger, wenn keine Spannung an den anderen analog-in-Pins anliegt.
+- **J10** - Anschluß für den Senderregler.
+- **J11** - Anschluß für die UKW-Taste.
+- **J12** - Anschluß für die TA-, MW- und Sprache-Tasten.
+
+
 
 Weiter zu ...
