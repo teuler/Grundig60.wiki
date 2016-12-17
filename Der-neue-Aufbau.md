@@ -55,6 +55,7 @@ Folgende Anschlüsse sind vorgesehen:
 - **J2_LED** - Strom- und Datenleitung für die RGB-LED(s)
 - **J3_power** - Spannungsversorgung des Audioverstärkers (mind. 5V, besser 6.5 V, siehe [hier](https://github.com/NikolaiRadke/NOKO/wiki/4_1_Stromversorgung))
 - **J4** - Jumper, legt den linken und rechten Kanal zusammen (mono) oder hält die Kanäle getrennt (stereo)
+- **J5** - ... mmh, der fehlt. Da wurde wohl eine Nummer übersprungen.
 - **J6** - optionaler I2C-Anschluss mit 5V-Versorgungsspannung (*vcc*, *gnd*, *scl*, *sda*). Hier ließe sich beispielsweise ein entsprechendes Display anschließen (derzeit ungenutzt).
 - **J7** - Anschluss von zwei Potis für Lautstärke (*vol*) und Tonregler (*ton*); hier werden die ursprünglichen Regler angeschlossen.
 - **J8** - optionaler Anschluss für ein weiteres Poti (derzeit ungenutzt).
@@ -70,6 +71,3 @@ Hier die fast vollständig bestückte Platine. Bisher konnte noch kein Fehler fe
 Lautstärkeregler und Originallautsprecher im Gehäuse sind angeschlossen und überraschenderweise funktioniert es ... Getestet wurde auch, ob der Seeeduino - welcher unter der weißen Platine sitzt - den Verstärker an- und ausschalten und den Audiokanal (*radio*, *AUX*) wechseln kann.
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic039.jpg)
-
-
-Weiter zu ...
