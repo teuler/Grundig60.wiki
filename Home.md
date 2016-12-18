@@ -1,5 +1,7 @@
 ##Das Grundig60-Projekt
 
+![](https://github.com/teuler/Grundig60/wiki/Originalzustand)  
+
 Startpunkt waren ein geerbtes [Grundig-Radio Typ 92 Rüster](http://www.radiomuseum.org/r/grundig_musikgeraet_92_1.html) (Jahrgang ca. 1959/60) und eine [Platine für ein DAB+ Radio](http://www.monkeyboard.org/products/85-developmentboard/80-dab-fm-digital-radio-development-board).
 
 ###Inhaltsverzeichnis
