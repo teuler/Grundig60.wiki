@@ -79,10 +79,10 @@ Lautstärkeregler und Originallautsprecher im Gehäuse sind angeschlossen und ü
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic039.jpg)
 
 
-Als nächstes wurde die Platine fertig bestückt und alles zusammen getestet. Und es lief! Zunächst war noch ein Grundrauschen zu hören, aber eine zusätzliche Leitung zwischen Audiobuchse-Erde am Verstärker und der Erde der DAB-Radioplatine löste das Problem fast vollständig. 
+Als nächstes wurde die Platine fertig bestückt und alles zusammen getestet. Und es lief! Zunächst war noch ein Grundrauschen zu hören, aber eine zusätzliche Leitung (das dunkelgrüne Kabel in der Mitte des Bildes unten) zwischen Audiobuchse-Erde am Verstärker und der Erde der DAB-Radioplatine löste das Problem zufriedenstellend. 
 
 Ein Schwachpunkt ist immer noch der DAB-Empfang - man muss mit der Antenne und dem Kabel viel "suchen", bevor der Empfang richtig gut ist. Da ist vielleicht noch eine aktive Antenne notwendig.
 
-Hier der vollständige Testaufbau:
+Hier der vollständige Testaufbau. Links im Bild sieht man die RGB-LED, die zukünftig die Frontscheibe des Radios beleuchten soll und Statusinformationen über Emfang, Sendersuche etc. vermittelt. Falls die LED nicht hell genug sein sollte, kann eine zweite ge"daisy-chained" werden.
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic040.jpg)
