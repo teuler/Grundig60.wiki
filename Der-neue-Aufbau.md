@@ -77,3 +77,12 @@ Hier die fast vollständig bestückte Platine. Bisher konnte noch kein Fehler fe
 Lautstärkeregler und Originallautsprecher im Gehäuse sind angeschlossen und überraschenderweise funktioniert es ... Getestet wurde auch, ob der Seeeduino - welcher unter der weißen Platine sitzt - den Verstärker an- und ausschalten und den Audiokanal (*radio*, *AUX*) wechseln kann.
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic039.jpg)
+
+
+Als nächstes wurde die Platine fertig bestückt und alles zusammen getestet. Und es lief! Zunächst war noch ein Grundrauschen zu hören, aber eine zusätzliche Leitung zwischen Audiobuchse-Erde am Verstärker und der Erde der DAB-Radioplatine löste das Problem fast vollständig. 
+
+Ein Schwachpunkt ist immer noch der DAB-Empfang - man muss mit der Antenne und dem Kabel viel "suchen", bevor der Empfang richtig gut ist. Da ist vielleicht noch eine aktive Antenne notwendig.
+
+Hier der vollständige Testaufbau:
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic040.jpg)
