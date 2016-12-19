@@ -13,9 +13,11 @@ Die Leiterplatine ist ein größeres "shield" für den Seeeduino Mega. Sie enhä
 ####Folgende Anschlüsse werden in der aktuellen Version verwendet:
 
 --- | --- 
+
 **J1_DAB**   | die serielle Verbindung zur DAB-Radio-Platine (*tx1*, *rx1*), dazu *shdn* (...) und *shnt* (...). 
 **J2_LED**   | Strom- und Datenleitung für die RGB-LED(s) 
 **J3_power** | Spannungsversorgung des Audioverstärkers (mind. 5V, besser 6.5 V, siehe [hier](https://github.com/NikolaiRadke/NOKO/wiki/4_1_Stromversorgung)) 
+
 --- | --- 
 
 - **J7** - Anschluss von zwei Potis für Lautstärke (*vol*) und Tonregler (*ton*); hier werden die ursprünglichen Regler angeschlossen.
