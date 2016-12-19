@@ -20,3 +20,5 @@ Anschließend wurden die Bedienelemente mit dem [Aufbau](https://github.com/teul
 Nach etwas Suchen fanden sich eine Kontaktkombination, die immer geschlossen ist, wenn entweder die TA-, die UKW- oder die MW-Taste gedrückt ist, und die unterbrochen wird, wenn die Aus-Taste betätigt wird. Diese Kontakte wurden verwendet, um die Stromzufuhr zum USB-Hub zu kontrollieren. Ein neuer Hohlstecker, der in die Rückwand eingebaut wird, nimmt den Stecker des Netzteils auf. Hier die "elegante" Lösung:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic034.jpg)
+
+Weiter zu [Platine und Anschlüsse](https://github.com/teuler/Grundig60/wiki/Platine-und-Anschl%C3%BCsse)
