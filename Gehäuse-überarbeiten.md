@@ -50,4 +50,4 @@ Dann wurde die Frontplatte mit Lautsprecher wieder ins Gehäuse eingeschraubt un
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic037.jpg)
 
-Die Basis mit den Bedienungselementen wird erst wieder eingesetzt, wenn die Elektronik fertig ist. Daher von hier aus zunächst weiter zum [neuen Aufbau](https://github.com/teuler/Grundig60/wiki/Der-neue-Aufbau).
+Die Basis mit den Bedienungselementen wird erst wieder eingesetzt, wenn die Elektronik fertig ist. Daher von hier aus zunächst weiter zum [neuen Aufbau](https://github.com/teuler/Grundig60/wiki/Der-neue-Aufbau) ...
