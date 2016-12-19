@@ -24,13 +24,17 @@ Anschluss | Bechreibung
 
 ####Folgende Jumper müssen gesetzt werden:
 
-- **J4** - Jumper, legt den linken und rechten Kanal zusammen (mono) oder hält die Kanäle getrennt (stereo)
-- **J9** - Jumper, hier kann kann man wählen, ob die Spannung, die zur Messung der Potis (*ton1*, *ton2*) angelegt wird, nur während der Messung anliegen soll (sie wird dann vom Pin *d7* geliefert), oder ob dauerhaft Spannung anliegen soll (*vcc*). Die Messung der Kapazität am Senderregler ist genauer und schwankt weniger, wenn keine Spannung an den anderen analog-in-Pins anliegt.
+Anschluss | Bechreibung
+--- | --- 
+**J4** | Jumper, legt den linken und rechten Kanal zusammen (mono) oder hält die Kanäle getrennt (stereo)
+**J9** | Jumper, hier kann kann man wählen, ob die Spannung, die zur Messung der Potis (*ton1*, *ton2*) angelegt wird, nur während der Messung anliegen soll (sie wird dann vom Pin *d7* geliefert), oder ob dauerhaft Spannung anliegen soll (*vcc*). Die Messung der Kapazität am Senderregler ist genauer und schwankt weniger, wenn keine Spannung an den anderen analog-in-Pins anliegt.
 
 ####Diese Anschlüsse sind optional für Erweiterungen vorhanden:
 
-- **J6** - optionaler I2C-Anschluss mit 5V-Versorgungsspannung (*vcc*, *gnd*, *scl*, *sda*). Hier ließe sich beispielsweise ein entsprechendes Display anschließen (derzeit ungenutzt).
-- **J8** - optionaler Anschluss für ein weiteres Poti (derzeit ungenutzt).
+Anschluss | Bechreibung
+--- | --- 
+**J6** | optionaler I2C-Anschluss mit 5V-Versorgungsspannung (*vcc*, *gnd*, *scl*, *sda*). Hier ließe sich beispielsweise ein entsprechendes Display anschließen (derzeit ungenutzt).
+**J8** | optionaler Anschluss für ein weiteres Poti (derzeit ungenutzt).
 
 ###Testen der Platine
 
