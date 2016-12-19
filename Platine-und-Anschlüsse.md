@@ -48,3 +48,5 @@ Ein Schwachpunkt ist immer noch der DAB-Empfang - man muss mit der Antenne und d
 Hier der vollständige Testaufbau. Links im Bild sieht man die RGB-LED, die zukünftig die Frontscheibe des Radios beleuchten soll und Statusinformationen über Emfang, Sendersuche etc. vermittelt. Falls die LED nicht hell genug sein sollte, kann eine zweite ge"daisy-chained" werden.
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic040.jpg)
+
+Weiter zur [Montage](https://github.com/teuler/Grundig60/wiki/Montage) ...
