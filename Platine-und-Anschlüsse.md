@@ -8,6 +8,8 @@ Die Leiterplatine ist ein größeres "shield" für den Seeeduino Mega. Sie enhä
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/DAB_Radio_v2_Leiterplatte.png)  
 
+###Anschlüsse
+
 ####Folgende Anschlüsse werden in der aktuellen Version verwendet:
 
 - **J1_DAB** - die serielle Verbindung zur DAB-Radio-Platine (*tx1*, *rx1*), dazu *shdn* (...) und *shnt* (...).
@@ -28,6 +30,7 @@ Die Leiterplatine ist ein größeres "shield" für den Seeeduino Mega. Sie enhä
 - **J6** - optionaler I2C-Anschluss mit 5V-Versorgungsspannung (*vcc*, *gnd*, *scl*, *sda*). Hier ließe sich beispielsweise ein entsprechendes Display anschließen (derzeit ungenutzt).
 - **J8** - optionaler Anschluss für ein weiteres Poti (derzeit ungenutzt).
 
+###Testen der Platine
 
 Hier die fast vollständig bestückte Platine. Bisher konnte noch kein Fehler festgestellt werden. Der Audio-Verstärker läuft schon mal. Um die richtigen Widerstände für den Lautstärkeregler ausprobieren (und ggf. ändern) zu können, wurden R5 bis R6 als Steckleisten ausgelegt. Links die beiden Audioeingänge (*radio*, *AUX*), rechts die Lautsprecheranschlüsse (als Klemmanschlüsse). 
 
