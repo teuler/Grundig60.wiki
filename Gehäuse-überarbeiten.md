@@ -36,18 +36,16 @@ Oberseite ohne Wasserring:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic033.jpg)
 
-Dann beizen (Holzbeize auf Wasserbasis, "Eiche"), über Nacht trocknen lassen und drei Schichten klarer Acryllack; dazwischen Anschleifen (mit 280er Körnung).
-
-...
-
-Derweil musste die Zierleiste neu lackiert werden (Kunstharz Emaille "lichtgrau" aus der Sprühdose). Hier das Resultat:
-
-...
+Dann beizen (Holzbeize auf Wasserbasis, "Eiche"), über Nacht trocknen lassen und drei Schichten klarer Acryllack; dazwischen Anschleifen (mit 280er Körnung). Derweil musste die Zierleiste neu lackiert werden (Kunstharz Emaille "lichtgrau" aus der Sprühdose). 
 
 ###Zusammenbau
 
-Dann wurde die Frontplatte mit Lautsprecher wieder ins Gehäuse eingeschraubt und die Zierleise mit Sekundenkleber befestigt:
+Dann wurde die Frontplatte mit Lautsprecher wieder ins Gehäuse eingeschraubt ... 
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic037.jpg)
+
+... und die Zierleise mit Sekundenkleber befestigt:
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic043.jpg)
 
 Die Basis mit den Bedienungselementen wird erst wieder eingesetzt, wenn die Elektronik fertig ist. Daher von hier aus zunächst weiter zum [neuen Aufbau](https://github.com/teuler/Grundig60/wiki/Der-neue-Aufbau) ...
