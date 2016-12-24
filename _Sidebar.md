@@ -6,3 +6,4 @@
 4.2 [Bedienungselemente](https://github.com/teuler/Grundig60/wiki/Bedienungselemente)  
 4.3 [Platine und Anschlüsse](https://github.com/teuler/Grundig60/wiki/Platine-und-Anschl%C3%BCsse)  
 5. [Montage](https://github.com/teuler/Grundig60/wiki/Montage)  
+6. [Fertig](https://github.com/teuler/Grundig60/wiki/Fertig)  
