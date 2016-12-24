@@ -34,3 +34,5 @@ Dann nur noch die Rückwand eingesetzt. Folgende Kabel sind zu sehen:
 * ein Kabel, das die I2C-Schnittstelle vom Radio-Shield plus 5V Stromversorgung und Reset-Leitung herausführt. Die Anschlüsse sind so angeordnet, dass optional ein kleines [OLED-Display](https://learn.adafruit.com/monochrome-oled-breakouts/wiring-128x32-i2c-display) aufgesteckt werden kann.
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic052.jpg)
+
+Weiter zum [fertigen Radio](https://github.com/teuler/Grundig60/wiki/Fertig) ...  
