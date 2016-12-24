@@ -30,6 +30,6 @@ Dann nur noch die Rückwand eingesetzt. Folgende Kabel sind zu sehen:
 * das Antennenkabel (rechts oben) - hier muss man vielleicht noch über eine aktive Antenne nachdenken. 
 * das Kabel mit der Buchse für die Stromversorgung (Mitte links), hier passt der Stecker des USB-Hub-Netzteils
 * ein USB-Kabel (ebenfalls Mitte links) für die Programmierung des Seeeduinos und um die Aktivität des Radios ggf. über ein serielles Termial zu beobachten oder steuern
-* ein I2C-Kabel mit 5V Stromversorgung und Reset-Leitung für ein kleines, optionales [OLED-Display](https://learn.adafruit.com/monochrome-oled-breakouts/wiring-128x32-i2c-display).
+* ein Kabel, das die I2C-Schnittstelle vom Radio-Shield plus 5V Stromversorgung und Reset-Leitung herausführt. Die Anschlüsse sind so angeordnet, dass optional ein kleines [OLED-Display](https://learn.adafruit.com/monochrome-oled-breakouts/wiring-128x32-i2c-display) aufgesteckt werden kann.
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic052.jpg)
