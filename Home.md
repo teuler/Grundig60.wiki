@@ -13,7 +13,8 @@ Startpunkt waren ein geerbtes [Grundig-Radio Typ 92 Rüster](http://www.radiomus
 4.1 [Der neue Aufbau](https://github.com/teuler/Grundig60/wiki/Der-neue-Aufbau)  
 4.2 [Bedienungselemente](https://github.com/teuler/Grundig60/wiki/Bedienungselemente)  
 4.3 [Platine und Anschlüsse](https://github.com/teuler/Grundig60/wiki/Platine-und-Anschl%C3%BCsse)  
-5. [Montage](https://github.com/teuler/Grundig60/wiki/Montage)  
+5. [Montage](https://github.com/teuler/Grundig60/wiki/Montage)    
+6. [Fertig](https://github.com/teuler/Grundig60/wiki/Fertig) 
 
 ###Danksagung
 
