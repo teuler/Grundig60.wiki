@@ -18,6 +18,7 @@ Die Basis nochmal von oben:
 
 ###Zusammenbau
 
+Die Basis kann einfach in das Gehäuse geschoben werden; es wird mit vier Schrauben von unten befestigt und sitzt dann perfekt - sehr schön durchdacht von Grundig. Links im Bild sieht man den USB-Hub, der einfach zwischen Wand und Basis geklemmt wurde. Er versorgt den Seeeduino, das DAB-Board und den Audioverstärker jeweils über einen Anschluss. Oben in den USB-Hub sind ein USB-Kabel (zum Programmieren des Mikrokontrollers) und das Stromkabel eingesteckt; letzteres führt zu einer Buchse, die hinten aus der Rückwand ragt (siehe unten): 
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic053.jpg)
 
