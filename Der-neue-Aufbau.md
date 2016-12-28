@@ -22,8 +22,8 @@ Es werden nur 3 Anschlüsse benötigt, aber solche mit mehr USB-Anschlüssen hab
 
 ###Optionale Komponten
 
-* *[TFT-Display mit SPI-Anschluss](https://learn.adafruit.com/1-8-tft-display/overview)*  
-Die Ansteuerung des Displays hat leider den DAB-Empfang gestört. Die Störungen traten nur auf, wenn der Bildschirminhalt geändert wurde, d.h. für seltene Statusmeldungen würde das wahrscheinlich akzeptabel sein. Allerdings war sowieso nicht klar, wo das angebracht werden sollte, ohne das Aussehen des Radios zu stark zu verändern. In der aktuellen Version wurde es daher weggelassen; das Shield enthält aber eine freie I2C-Schnittstelle, über die man an entsprechendes Display (z.B. ein [monochromes OLED-Display](https://www.adafruit.com/product/931)) anschließen könnte.
+* *Display*  
+Der Test mit einem [SPI-TFT-Display](https://learn.adafruit.com/1-8-tft-display/overview) war leider ernüchternd, jedes Mal, wenn das Display angesteuert wurde, war der DAB-Empfang gestört. Das Problem wurde verschoben und - um flexibel zu sein - das das Shield mit einer freien I2C-Schnittstelle ausgestattet. Hier lässt sich z.B. ein [monochromes OLED-Display](https://learn.adafruit.com/monochrome-oled-breakouts) anschließen. Auf der 128x64 Pixel-Version lassen sich genügend Informationen zu Sender und Zustand des Radios unterbringen.
 
 ###Testaufbau
 
