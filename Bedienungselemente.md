@@ -21,4 +21,4 @@ Nach etwas Suchen fanden sich eine Kontaktkombination, die immer geschlossen ist
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic034.jpg)
 
-Weiter zu [Platine und Anschlüsse](https://github.com/teuler/Grundig60/wiki/Platine-und-Anschl%C3%BCsse)
+Weiter zu [Platine und Anschlüsse](https://github.com/teuler/Grundig60/wiki/Platine-und-Anschl%C3%BCsse) ...
