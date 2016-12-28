@@ -23,7 +23,7 @@ Es werden nur 3 Anschlüsse benötigt, aber solche mit mehr USB-Anschlüssen hab
 ###Optionale Komponten
 
 * *Display*  
-Der Test mit einem [SPI-TFT-Display](https://learn.adafruit.com/1-8-tft-display/overview) war leider ernüchternd, jedes Mal, wenn das Display angesteuert wurde, war der DAB-Empfang gestört. Das Problem wurde verschoben und - um flexibel zu sein - das das Shield mit einer freien I2C-Schnittstelle ausgestattet. Hier lässt sich z.B. ein [monochromes OLED-Display](https://learn.adafruit.com/monochrome-oled-breakouts) anschließen. Auf der 128x64 Pixel-Version lassen sich genügend Informationen zu Sender und Zustand des Radios unterbringen - [hier](https://github.com/teuler/Grundig60/wiki/Erweiterungen) die Details.
+Der Test mit einem [SPI-TFT-Display](https://learn.adafruit.com/1-8-tft-display/overview) war leider ernüchternd, jedes Mal, wenn das Display angesteuert wurde, war der DAB-Empfang gestört. Das Problem wurde verschoben und - um flexibel zu sein - das das Shield mit einer freien I2C-Schnittstelle ausgestattet. Hier lässt sich z.B. ein [monochromes OLED-Display](https://learn.adafruit.com/monochrome-oled-breakouts) anschließen. Auf der 128x64 Pixel-Version lassen sich genügend Informationen zu Sender und Zustand des Radios unterbringen - die Details findet man unter [Erweiterungen](https://github.com/teuler/Grundig60/wiki/Erweiterungen).
 
 ###Testaufbau
 
