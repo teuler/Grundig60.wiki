@@ -18,3 +18,5 @@ Ein paar Dinge, die noch getan werden können/müssen:
   * eine sinnvolle Verwendung für den bislang unbenutzen Ton-Regler; hier könnte man die Equalizer-Einstellungen des DAB-Boards auswählen lassen.
 * AUX-Eingang nach außen legen und über die TA-Taste aktivierbar machen.
 * In irgendeiner Form ein externes Display hinzufügen, damit Infos über den Sender sichtbar sind oder auch Statusmeldungen des Radios etwas klarer als über die RGB-LED ausgegeben werden können.
+
+Weiter zu [Erweiterungen](https://github.com/teuler/Grundig60/wiki/Erweiterungen) ... 
