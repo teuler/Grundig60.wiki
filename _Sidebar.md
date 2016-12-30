@@ -7,4 +7,4 @@
 4.3 [Platine und Anschlüsse](https://github.com/teuler/Grundig60/wiki/Platine-und-Anschl%C3%BCsse)  
 5. [Montage](https://github.com/teuler/Grundig60/wiki/Montage)  
 6. [Fertig](https://github.com/teuler/Grundig60/wiki/Fertig)  
-7. [Erweiterungen](https://github.com/teuler/Grundig60/wiki/Erweiterungen)  
+7. [Verbesserungen und Erweiterungen](https://github.com/teuler/Grundig60/wiki/Erweiterungen)  
