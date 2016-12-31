@@ -35,7 +35,7 @@ Dann nur noch die Rückwand eingesetzt. Folgende Kabel und Anschlüsse sind vorh
 * das Antennenkabel (rechts oben) - hier muss man vielleicht noch über eine aktive Antenne nachdenken. 
 * das Kabel mit der Buchse für die Stromversorgung (Mitte links), hier passt der Stecker des USB-Hub-Netzteils
 * ein USB-Kabel (ebenfalls Mitte links) für die Programmierung des Seeeduinos und um die Aktivität des Radios ggf. über ein serielles Termial zu beobachten oder steuern
-* ein Kabel, das die I2C-Schnittstelle vom Radio-Shield plus 5V Stromversorgung und Reset-Leitung herausführt. Hier kann optional ein kleines [OLED-Display](https://learn.adafruit.com/monochrome-oled-breakouts/wiring-128x64-i2c-display) aufgesteckt werden (siehe [Verbesserungen und Erweiterungen](https://github.com/teuler/Grundig60/wiki/Verbesserungen-und-Erweiterungen)).
+* ein Kabel, das die I2C-Schnittstelle vom Radio-Shield plus 5V Stromversorgung und Reset-Leitung herausführt. Hier kann optional ein kleines [OLED-Display](https://learn.adafruit.com/monochrome-oled-breakouts/overview) aufgesteckt werden (siehe [Verbesserungen und Erweiterungen](https://github.com/teuler/Grundig60/wiki/Verbesserungen-und-Erweiterungen)).
 * eine Buchse für einen 3.5 mm Klinkenstecker, um ein externes Audiosignal auf den AUX-Eingang des Verstärkers zu geben (nicht sichtbar). 
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic052.jpg)
