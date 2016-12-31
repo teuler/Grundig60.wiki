@@ -10,13 +10,11 @@ Hier ist das (weitgehend) fertige Radio ...
 
 ###Was noch zu tun ist ...
 
-Ein paar Dinge, die noch getan werden können/müssen:
+Ein paar Dinge, die noch getan werden müssen:
 
 * Empfang mit aktiver Antenne verbessern?
-* Das Programm verbessern - derzeit ist es noch sehr rudimentär und erlaubt gerade mal den Sender zu wechseln. Zum Beispiel braucht es:
-  * eine Tastenkombination (z.B. gedrückte Sprache-Taste beim Anschalten des Radios) um den automatischen Sendersuchlauf zu starten und anschließend den Senderwahl-Regler zu kalibieren. 
-  * eine sinnvolle Verwendung für den bislang unbenutzen Ton-Regler; hier könnte man die Equalizer-Einstellungen des DAB-Boards auswählen lassen.
-  * ~~AUX-Eingang nach außen legen und über die TA-Taste aktivierbar machen.~~ (Erledigt)
-  * ~~In irgendeiner Form ein externes Display hinzufügen, damit Infos über den Sender sichtbar sind oder auch Statusmeldungen des Radios etwas klarer als über die RGB-LED ausgegeben werden können.~~ (Erledigt)
+* Das Programm verbessern - derzeit ist es noch sehr rudimentär und erlaubt gerade mal den Sender zu wechseln und zwischen dem Radio (MW-Taste) und dem AUX-Eingang (TA-Taste) hin- und herzuschalten. Zum Beispiel braucht es:
+  * eine Tastenkombination (z.B. bei laufendem Radio Sprache-Taste drücken) um den automatischen Sendersuchlauf zu starten und anschließend den Senderwahl-Regler zu kalibieren. 
+  * eine sinnvolle Verwendung für den bislang unbenutzen Ton-Regler; hier könnte man die Equalizer-Einstellungen des DAB-Boards oder die Farbe der RGB-LEB-Beleuchtung auswählen lassen.
 
 Weiter zu [Verbesserungen und Erweiterungen](https://github.com/teuler/Grundig60/wiki/Verbesserungen-und-Erweiterungen) ... 
