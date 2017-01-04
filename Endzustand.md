@@ -20,6 +20,8 @@ Hier ist das (weitgehend) fertige Radio ...
 
 * Der **Senderwahl-Regler** stellt den DAB-Kanal/Sender ein. Die durch die automatische Sendersuche (noch nicht auf die Bedienelemente gelegt, siehe unten) gefundenen DAB-Sender werden auf den Bereich des Senderwahl-Reglers verteilt; die Software fragt die Position des Reglers ab (über die eingestellte Kapazität, siehe [Bedienelemente](https://github.com/teuler/Grundig60/wiki/Bedienungselemente)) und wechselt entsprechend den Sender.
 
+  Da der Drehkondensator sehr empfindlich ist und z.B. selbst auf "Körpernähe" reagieren kann, muss man manchmal die Regler-Stellung etwas variieren, damit der Sender stabil ausgewählt wird. In sofern bekommt man unfreiwillig etwas vom alten Bedien"komfort" zurück.
+
 * **UKW-** und **Sprache-Taste** sowie der **Ton-Regler** (der seitliche Knopf am Lautstärke-Regler) bewirken noch nichts; deren Zustände werden aber bereits intern von der Software abgefragt. 
 
 * Die Farbe derSenderskalen-Beleuchtung (RGB-LEDs) zeigt den Betriebszustand an:
