@@ -8,6 +8,24 @@ Hier ist das (weitgehend) fertige Radio ...
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic048.jpg)
 
+###Funktionen
+
+* Die **AUS-Taste** bewirkt, dass alle gedrückten Tasten (bis auf die Sprache-Taste) hochspringen. Wenn weder UKW- TA- oder MW-Tast gedrückt sind, ist das Radio aus (stromlos).
+
+* Die **MW-Taste** schaltet das Radio komplett an und das Relais, dass vor dem Audio-Verstärker sitzt, auf den Radio-Eingang. Das DAB-Radio wird aktiviert.
+
+* Die **TA-Taste** schaltet das Radio komplett an und das Relais auf den AUX-Eingang.
+
+* Der **Lautstärke-Regler** regelt die Lautstärke direkt am Audio-Verstärker (wird nicht vom Mikrokontroller abgefragt).
+
+* Der **Senderwahl-Regler** stellt den DAB-Kanal/Sender ein. Die durch *auto-search* (noch nicht auf die Bedienelemente gelegt, siehe unten) gefundenen DAB-Sender werden auf den Bereich des Senderwahl-Reglers verteilt; die Software fragt die Position des Reglers ab (über die eingestellte Kapazität, siehe [Bedienelemente](https://github.com/teuler/Grundig60/wiki/Bedienungselemente)) und wechselt entsprechend den Sender.
+
+* **UKW-** und **Sprache-Taste** sowie der **Ton-Regler** (der seitliche Knopf am Lautstärke-Regler) bewirken noch nichts; deren Zustände werden aber bereits intern von der Software abgefragt. 
+
+* Die Farbe derSenderskalen-Beleuchtung (RGB-LEDs) zeigt den Betriebszustand an:
+  - 
+
+
 ###Was noch zu tun ist ...
 
 Ein paar Dinge, die noch getan werden müssen:
