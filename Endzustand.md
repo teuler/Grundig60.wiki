@@ -22,7 +22,15 @@ Hier ist das (weitgehend) fertige Radio ...
 
   Da der Drehkondensator sehr empfindlich ist und z.B. selbst auf "Körpernähe" reagieren kann, muss man manchmal die Regler-Stellung etwas variieren, damit der Sender stabil ausgewählt wird. In sofern bekommt man unfreiwillig etwas vom alten Bedien"komfort" zurück.
 
-* **UKW-** und **Sprache-Taste** sowie der **Ton-Regler** (der seitliche Knopf am Lautstärke-Regler) bewirken noch nichts; deren Zustände werden aber bereits intern von der Software abgefragt. 
+* Wenn das DAB-Radio aktiv ist (MW-Taste gedrückt), startet die **Sprache-Taste** den DAB-Sendersuchlauf. Falls angeschlossen, erscheinen auf dem Display erscheinen entsprechende Anweisungen. 
+
+  1. Zunächst wird gewartet, ob der Benutzer die Prozedur ggf. abbrechen möchte; wenn innerhalb von ca. 5 Sekunden die Sprache-Taste wieder gelöst wird, wechselt das Gerät wieder zurück in den DAB-Radiobetrieb.
+
+  2. Es wird darauf gewartet, dass der Benutzer die Sprache-Taste wieder löst (dieser Schritt dient dazu, am Schluss mit gelöster Sprache-Taste zu enden; siehe unten). Dann wird der interne Programmspeicher gelöscht, der DAB-Chip startet neu und beginnt mit der Sendersuche. 
+
+  3. Wenn Sender gefunden wurden, muss der Senderwahl-Regler kalibiert werden, d.h. die Sender werden auf dem verfügbaren Bereich "verteilt". Der Benutzer aufgefordert, den Senderwahl-Regler ganz nach links zu drehen und anschließend die Sprache-Taste zu drücken. Dann muss der Senderwahl-Regler ganz nach rechts gedreht und anschließend die Sprache-Taste gelöst werden. Die Einstellungen werden im EEPROM des Mikrokontrollers (Seeeduino) gespeichert. Damit ist die Prozedur abgeschlossen und das Gerät wechselt wieder in den DAB-Radiobetrieb.
+
+* **UKW-Taste** und **Ton-Regler** (der seitliche Knopf am Lautstärke-Regler) bewirken noch nichts; deren Zustände werden aber bereits intern von der Software abgefragt. 
 
 * Die Farbe derSenderskalen-Beleuchtung (RGB-LEDs) zeigt den Betriebszustand an:
   - *weiss* - das Radio "bootet"
@@ -41,7 +49,6 @@ Ein paar Dinge, die noch getan werden müssen:
 
 * Empfang mit aktiver Antenne verbessern?
 * Das Programm verbessern - derzeit ist es noch sehr rudimentär und erlaubt gerade mal den Sender zu wechseln und zwischen dem Radio (MW-Taste) und dem AUX-Eingang (TA-Taste) hin- und herzuschalten (siehe oben). Zum Beispiel braucht es:
-  * eine Tastenkombination (z.B. bei laufendem Radio Sprache-Taste drücken) um den automatischen Sendersuchlauf zu starten und anschließend den Senderwahl-Regler zu kalibieren. 
   * eine sinnvolle Verwendung für den bislang unbenutzen Ton-Regler; hier könnte man die Equalizer-Einstellungen des DAB-Boards oder die Farbe der RGB-LEB-Beleuchtung auswählen lassen.
   * das DAB-Modul enthält auch einen konventionellen UKW-Empfänger; den könnte man auch ansteuern und auf die bisher unbenutzte UKW-Taste legen.
 
