@@ -22,7 +22,7 @@ Hier ist das (weitgehend) fertige Radio ...
 
   Da der Drehkondensator sehr empfindlich ist und z.B. selbst auf "Körpernähe" reagieren kann, muss man manchmal die Regler-Stellung etwas variieren, damit der Sender stabil ausgewählt wird. In sofern bekommt man unfreiwillig etwas vom alten Bedien"komfort" zurück.
 
-* Wenn das DAB-Radio aktiv ist (MW-Taste gedrückt), startet die **Sprache-Taste** den DAB-Sendersuchlauf. Falls angeschlossen, erscheinen auf dem Display erscheinen entsprechende Anweisungen. Die LED der Senderanzeige pulsiert immer dann, wenn eine Benutzeraktion erforderlich ist.
+* Wenn das DAB-Radio aktiv ist (MW-Taste gedrückt), startet die **Sprache-Taste** den DAB-Sendersuchlauf. Falls angeschlossen, erscheinen auf dem Display entsprechende Anweisungen. Die LED der Senderanzeige pulsiert immer dann, wenn eine Benutzeraktion erforderlich ist.
 
   1. Zunächst wird gewartet, ob der Benutzer die Prozedur ggf. abbrechen möchte; wenn innerhalb von ca. 5 Sekunden die Sprache-Taste wieder gelöst wird, wechselt das Gerät wieder zurück in den DAB-Radiobetrieb.
 
