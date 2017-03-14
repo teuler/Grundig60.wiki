@@ -22,7 +22,7 @@ Anstatt den Stoff aufzukleben - hier gab es zuviele negative bzw. widersprüchli
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic036.jpg)
 
-###Gehäuse
+### Gehäuse
 
 Hier das Gehäuse vor der Überarbeitung; der Lack ist teilweise abgeschliffen und auf der Oberseite prangt ein häßlicher Wasserring:
 
