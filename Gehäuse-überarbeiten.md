@@ -1,4 +1,4 @@
-###Frontplatte mit Lautsprecher
+### Frontplatte mit Lautsprecher
 
 Um das Holzgehäuse abschleifen und neu lackieren zu können, wurde die Frontplatte mit dem Lautsprecher abmontiert:
 
@@ -38,7 +38,7 @@ Oberseite ohne Wasserring:
 
 Dann beizen (Holzbeize auf Wasserbasis, "Eiche"), über Nacht trocknen lassen und drei Schichten klarer Acryllack; dazwischen Anschleifen (mit 280er Körnung). Derweil musste die Zierleiste neu lackiert werden (Kunstharz Emaille "lichtgrau" aus der Sprühdose). 
 
-###Zusammenbau
+### Zusammenbau
 
 Dann wurde die Frontplatte mit Lautsprecher wieder ins Gehäuse eingeschraubt ... 
 
