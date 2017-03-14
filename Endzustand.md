@@ -1,4 +1,4 @@
-###Endzustand ...
+### Endzustand ...
 
 Hier ist das (weitgehend) fertige Radio ...
 
@@ -8,7 +8,7 @@ Hier ist das (weitgehend) fertige Radio ...
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic048.jpg)
 
-###Funktionen
+### Funktionen
 
 * Die **AUS-Taste** bewirkt, dass alle gedrückten Tasten (bis auf die Sprache-Taste) hochspringen. Wenn weder UKW- TA- oder MW-Tast gedrückt sind, ist das Radio aus (stromlos).
 
@@ -43,7 +43,7 @@ Hier ist das (weitgehend) fertige Radio ...
   
 * Bis auf die AUS-Taste und den Lautstärke-Regler wirken alle Bedienelemente "indirekt", d.h. die werden von der Software abgefragt. D.h. durch Umschreiben der software man kann die Funktionen fast beliebig ändern.
 
-###Was weiter zu tun ist ...
+### Was weiter zu tun ist ...
 
 Ein paar Dinge, die noch getan werden müssen:
 
