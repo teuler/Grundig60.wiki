@@ -1,4 +1,4 @@
-###Montage der Platinen auf der alten Basis
+### Montage der Platinen auf der alten Basis
 
 Evolution der Platinenhalter aus dem 3D-Drucker:
 
@@ -18,7 +18,7 @@ Die Basis nochmal von oben:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/pic046.jpg)
 
-###Zusammenbau
+### Zusammenbau
 
 Die Basis kann einfach in das Gehäuse geschoben werden; es wird mit vier Schrauben von unten befestigt und sitzt dann perfekt - sehr schön durchdacht von Grundig. 
 
