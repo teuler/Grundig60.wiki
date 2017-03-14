@@ -1,4 +1,4 @@
-###Platine
+### Platine
 
 Hier die Verschaltung in der Steckplatinen-Ansicht, mit Fritzing erstellt:
 
@@ -8,9 +8,9 @@ Die Leiterplatine ist ein größeres "shield" für den Seeeduino Mega. Sie enhä
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/DAB_Radio_v2_Leiterplatte.png)  
 
-###Anschlüsse
+### Anschlüsse
 
-####Folgende Anschlüsse werden in der aktuellen Version verwendet:
+#### Folgende Anschlüsse werden in der aktuellen Version verwendet:
 
 Anschluss | Bechreibung
 --- | --- 
@@ -22,21 +22,21 @@ Anschluss | Bechreibung
 **J11** | Anschluß für die UKW-Taste.
 **J12** | Anschluß für die TA-, MW- und Sprache-Tasten.
 
-####Folgende Jumper müssen gesetzt werden:
+#### Folgende Jumper müssen gesetzt werden:
 
 Anschluss | Bechreibung
 --- | --- 
 **J4** | Jumper, legt den linken und rechten Kanal zusammen (mono) oder hält die Kanäle getrennt (stereo)
 **J9** | Jumper, hier kann kann man wählen, ob die Spannung, die zur Messung der Potis (*ton1*, *ton2*) angelegt wird, nur während der Messung anliegen soll (sie wird dann vom Pin *d7* geliefert), oder ob dauerhaft Spannung anliegen soll (*vcc*). Die Messung der Kapazität am Senderregler ist genauer und schwankt weniger, wenn keine Spannung an den anderen analog-in-Pins anliegt.
 
-####Diese Anschlüsse sind optional für Erweiterungen vorhanden:
+#### Diese Anschlüsse sind optional für Erweiterungen vorhanden:
 
 Anschluss | Bechreibung
 --- | --- 
 **J6** | optionaler I2C-Anschluss mit 5V-Versorgungsspannung (*vcc*, *gnd*, *scl*, *sda*). Hier ließe sich beispielsweise ein entsprechendes Display anschließen (derzeit ungenutzt).
 **J8** | optionaler Anschluss für ein weiteres Poti (derzeit ungenutzt).
 
-###Testen der Platine
+### Testen der Platine
 
 Hier die fast vollständig bestückte Platine. Bisher konnte noch kein Fehler festgestellt werden. Der Audio-Verstärker läuft schon mal. Um die richtigen Widerstände für den Lautstärkeregler ausprobieren (und ggf. ändern) zu können, wurden R5 bis R6 als Steckleisten ausgelegt. Links die beiden Audioeingänge (*radio*, *AUX*), rechts die Lautsprecheranschlüsse (als Klemmanschlüsse). 
 
