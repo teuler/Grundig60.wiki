@@ -1,10 +1,10 @@
-###Übersicht
+### Übersicht
 
 Dieses Diagramm zeigt die wesentlichen Komponenten und Verbindungen:
 
 ![](https://github.com/teuler/Grundig60/blob/master/pictures/Schema.png)
 
-###Hauptkomponenten
+### Hauptkomponenten
 
 * *[DAB/DAB+ FM Digital Radio Development Board](http://www.monkeyboard.org/products/85-developmentboard/80-dab-fm-digital-radio-development-board)*  
 Das Board enthält ein kombiniertes DAB/UKW-Radio (Keystone T1_L4A_8290C) und einen PIC Mikrokontroller (PIC18F14K50). Der Mikrokontroller enthält eine Firmware mit einem einfachen serielles Protokoll, dass es ermöglicht, das Radio als HID-Gerät von einem PC aus anzusprechen. Die Leute von Monkeyboard liefern dazu eine Windows-DLL und ein entsprechendes (Visual Basic) Programm zum Testen. Will man das Radio direkt von einem Arduino aus ansprechen, muss die Firmware auf dem PIC durch eine Version ersetzen, die sich nicht mehr in die serielle Kommunikation "einmischt" (siehe Anweisungen auf der Webseite von Monkeyboard). 
@@ -20,12 +20,12 @@ Hat mehr als eine serielle Schnittstelle in Hardware ausgeführt (eine wird für
 * *USB-Hub mit Netzteil* zur Stromversorgung  
 Es werden nur 3 Anschlüsse benötigt, aber solche mit mehr USB-Anschlüssen haben i.d.R. den Vorteil, dass sie ein stärkeres Netzteil mitbringen (z.B. 3,5 A bei 7-fach).
 
-###Optionale Komponten
+### Optionale Komponten
 
 * *Display*  
 Der Test mit einem [SPI-TFT-Display](https://learn.adafruit.com/1-8-tft-display/overview) war leider ernüchternd, jedes Mal, wenn das Display angesteuert wurde, war der DAB-Empfang gestört. Das Problem wurde verschoben und - um flexibel zu sein - das das Shield mit einer freien I2C-Schnittstelle ausgestattet. Hier lässt sich z.B. ein [monochromes OLED-Display](https://learn.adafruit.com/monochrome-oled-breakouts) anschließen. Auf der 128x64 Pixel-Version lassen sich genügend Informationen zu Sender und Zustand des Radios unterbringen - die Details findet man unter [Erweiterungen](https://github.com/teuler/Grundig60/wiki/Erweiterungen).
 
-###Testaufbau
+### Testaufbau
 
 Hier ein Bild des ersten Testaufbaus:
 
