@@ -54,7 +54,7 @@ Ein paar Dinge, die noch getan werden müssen:
 
 * Empfang mit aktiver Antenne verbessern?
 * Das Programm verbessern - derzeit ist es noch sehr rudimentär und erlaubt gerade mal den Sender zu wechseln und zwischen dem Radio (MW-Taste) und dem AUX-Eingang (TA-Taste) hin- und herzuschalten (siehe oben). Zum Beispiel braucht es:
-  * eine sinnvolle Verwendung für den bislang unbenutzen Ton-Regler; hier könnte man die Equalizer-Einstellungen des DAB-Boards oder die Farbe der RGB-LEB-Beleuchtung auswählen lassen.
+  * eine sinnvollere Verwendung für den Ton-Regler; wenn man das Problem mit der Senderwahl-Stabilität (siehe oben) anders lösen würde, könnte man hier die Equalizer-Einstellungen des DAB-Boards oder die Farbe der RGB-LEB-Beleuchtung auswählen lassen.
   * das DAB-Modul enthält auch einen konventionellen UKW-Empfänger; den könnte man auch ansteuern und auf die bisher unbenutzte UKW-Taste legen.
 
 Weiter zu [Verbesserungen und Erweiterungen](https://github.com/teuler/Grundig60/wiki/Verbesserungen-und-Erweiterungen) ... 
