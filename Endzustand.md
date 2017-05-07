@@ -20,7 +20,12 @@ Hier ist das (weitgehend) fertige Radio ...
 
 * Der **Senderwahl-Regler** stellt den DAB-Kanal/Sender ein. Die durch die automatische Sendersuche (noch nicht auf die Bedienelemente gelegt, siehe unten) gefundenen DAB-Sender werden auf den Bereich des Senderwahl-Reglers verteilt; die Software fragt die Position des Reglers ab (über die eingestellte Kapazität, siehe [Bedienelemente](https://github.com/teuler/Grundig60/wiki/Bedienungselemente)) und wechselt entsprechend den Sender.
 
-  Da der Drehkondensator sehr empfindlich ist und z.B. selbst auf "Körpernähe" reagieren kann, muss man manchmal die Regler-Stellung etwas variieren, damit der Sender stabil ausgewählt wird. In sofern bekommt man unfreiwillig etwas vom alten Bedien"komfort" zurück.
+  Da der Drehkondensator sehr empfindlich ist und z.B. selbst auf "Körpernähe" reagieren kann, muss man manchmal die Regler-Stellung etwas variieren, damit der Sender stabil ausgewählt wird. In sofern bekommt man unfreiwillig etwas vom alten Bedien"komfort" zurück. 
+
+  **EDIT**: Bei vielen Sendern tritt allerdings das Problem auf, dass der relativ kleine Kapazitätsbereich in zu kleine Schritte unterteilt wird, so dass das Radio ständig zwischen benachbarten Stationen oszilliert. Das Problem könnte man
+programmtechnisch sicher lösen, z.B. indem man nur die Sender behält, die man wirklich möchte. Dies ist aber aufwendig und derzeit zeitlich "nicht drin". Daher ein einfacher Fix; siehe "Ton-Regler".
+
+* Der **Ton-Regler** (der seitliche Knopf am Lautstärke-Regler) wird als einfacher Schalter benutzt, um den monentan gewählten Sender "festzuklemmen": Wenn der Regler weit nach links gedreht ist (schräg nach oben zeigt), reagiert das Radio ganz normal auf den Sender-Regler. Hat man einen Sender gewählt, so kann man den Senderwechsel unterbinden, in dem man den Ton-Regler weit nach rechts (zeigt schräg nach unten) dreht. 
 
 * Wenn das DAB-Radio aktiv ist (MW-Taste gedrückt), startet die **Sprache-Taste** den DAB-Sendersuchlauf. Falls angeschlossen, erscheinen auf dem Display entsprechende Anweisungen. Die LED der Senderanzeige pulsiert immer dann, wenn eine Benutzeraktion erforderlich ist.
 
@@ -30,7 +35,7 @@ Hier ist das (weitgehend) fertige Radio ...
 
   3. Wenn Sender gefunden wurden, muss der Senderwahl-Regler kalibiert werden, d.h. die Sender werden auf dem verfügbaren Bereich "verteilt". Der Benutzer aufgefordert, den Senderwahl-Regler ganz nach links zu drehen und anschließend die Sprache-Taste zu drücken. Dann muss der Senderwahl-Regler ganz nach rechts gedreht und anschließend die Sprache-Taste gelöst werden. Die Einstellungen werden im EEPROM des Mikrokontrollers (Seeeduino) gespeichert. Damit ist die Prozedur abgeschlossen und das Gerät wechselt wieder in den DAB-Radiobetrieb.
 
-* **UKW-Taste** und **Ton-Regler** (der seitliche Knopf am Lautstärke-Regler) bewirken noch nichts; deren Zustände werden aber bereits intern von der Software abgefragt. 
+* Die **UKW-Taste** bewirkt noch nichts; deren Zustand wird aber bereits intern von der Software abgefragt. 
 
 * Die Farbe derSenderskalen-Beleuchtung (RGB-LEDs) zeigt den Betriebszustand an:
   - *weiss* - das Radio "bootet"
