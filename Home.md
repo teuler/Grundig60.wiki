@@ -31,6 +31,6 @@ Der Ersatz-Stoffbezug für die Lautsprecherfront stammt von [Corrien Maas](http:
 
 In der Make Ausgabe 02/2017 wurde das Radio auf Seite 60 als [Community-Projekt](https://shop.heise.de/katalog/community-projekte-ef550c) vorgestellt.
 
-![](https://github.com/teuler/Grundig60/blob/master/pictures/Make02-17.jpg) ![](https://github.com/teuler/Grundig60/blob/master/pictures/Make02-17_S60.jpg) ![](https://github.com/teuler/Grundig60/blob/master/pictures/Make02-17_S61.jpg)  
+![](https://github.com/teuler/Grundig60/blob/master/pictures/Make02-17.jpg) ![](https://github.com/teuler/Grundig60/blob/master/pictures/Make02-17_S61.jpg) ![](https://github.com/teuler/Grundig60/blob/master/pictures/Make02-17_S60.jpg)  
 
 _Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen._
