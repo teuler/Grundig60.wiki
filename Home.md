@@ -26,3 +26,9 @@ Jonathan Nethercott für seine simple aber erstaunlich genaue [Methode zur Kapaz
 ### Material
 
 Der Ersatz-Stoffbezug für die Lautsprecherfront stammt von [Corrien Maas](http://www.corrienmaas.nl/).
+
+### Das Grundig60 im Make-Magazin
+
+In der Make Ausgabe 02/2017 wurde das Radio auf Seite 60 als [Community-Projekt](https://shop.heise.de/katalog/community-projekte-ef550c) vorgestellt.
+
+![](https://github.com/teuler/Grundig60/blob/master/pictures/pic041.jpg)
