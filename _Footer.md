@@ -1,1 +1,1 @@
-Zuletzt aktualisiert am 07.06.2017
+Zuletzt aktualisiert am 31.10.2017
