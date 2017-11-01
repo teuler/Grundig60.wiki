@@ -4,7 +4,7 @@ Lange Werbestrecken vor den Nachrichten nicht anzuhören zu wollen, aber das Rad
 
 Daher wurde eine simple Pausefunktion hinzugefügt, die, wenn aktiviert, das Radio bis zur nächsten halben oder vollen Stunde stumm schaltet, um rechtzeitig zu den Nachrichten die Lautstärke wieder hoch zu regeln. Damit muss man vor einer besonders langen Werbestrecke zwar noch einmal zum Radio gehen, um die Funktion zu aktivieren, verpasst aber dann keine Nachrichten mehr. 
 
-Wie die Funktion aktiviert wird, ist unter [Endzustand](https://github.com/teuler/Grundig60/wiki/Endzustand) beschrieben.
+Wie die Funktion aktiviert wird, ist unter [Endzustand](https://github.com/teuler/Grundig60/wiki/Endzustand) (bei **Tonregler**) beschrieben.
 
 ### Display
 
